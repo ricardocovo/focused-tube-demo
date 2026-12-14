@@ -3,6 +3,8 @@ scripts:
     command: node .github/scripts/copy-env.mjs
     triggers:
       - session.create
+  - name: Overwrite worktree .env
+    command: node .github/scripts/copy-env.mjs --overwrite
   - name: Install dependencies
     command: npm ci
     triggers:
